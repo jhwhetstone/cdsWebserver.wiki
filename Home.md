@@ -2,8 +2,8 @@
 
 ## PESC CDS EdExchange Project Information for Developers
 * [Git/GitHub](Developer Documentation (Git GitHub))
-* [Developer Documentation (Maven)](Maven)
-* [Developer Documentation (Tomcat)](Tomcat)
+* [Maven](Developer Documentation (Maven))
+* [Tomcat](Developer Documentation (Tomcat))
 * WSDL
 * Database
 
