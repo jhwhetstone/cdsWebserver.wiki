@@ -1,9 +1,9 @@
 # Welcome to the cdsWebserver wiki
 
 ## Developer Documentation
-* Git/GitHub
-* Maven
-* Tomcat
+* [Developer Documentation (Git/GitHub)](Git/GitHub)
+* [Developer Documentation (Maven)](Maven)
+* [Developer Documentation (Tomcat)](Tomcat)
 * WSDL
 * Database
 
