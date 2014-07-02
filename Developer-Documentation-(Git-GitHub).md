@@ -1,4 +1,4 @@
-# PESC CDS EdExchange Project Information for Developers (Git/GitHub)
+# Developer Documentation (Git/GitHub)
 
 * Git/GitHub
 * Adding .gitignore File
