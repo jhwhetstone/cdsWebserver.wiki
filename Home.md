@@ -4,6 +4,6 @@
 * [Git/GitHub](Developer Documentation (Git GitHub))
 * [Maven](Developer Documentation (Maven))
 * [Tomcat](Developer Documentation (Tomcat))
-* WSDL
+* WSDL/Web Service
 * Database
 
