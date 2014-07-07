@@ -13,7 +13,7 @@ Responds To (manager apps on Directory Server):
 * Update Organization Directory
 * Update Local Options
 
-### Web App Fron-Ends:
+### Web App Front-Ends:
 * System Manager
 * CDS Server Manager
 
@@ -33,3 +33,9 @@ Request/Response:
 * Get Organizations
 * Get Delivery Location
 * Get Delivery Options
+
+### Web App Front-Ends:
+* Vendor
+* Client
+* Manager
+
