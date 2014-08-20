@@ -1,3 +1,2 @@
-[SourceDestinationType](SourceDestinationType)
-
-[OrganizationType](OrganizationType)
+* [SourceDestinationType](SourceDestinationType)
+* [OrganizationType](OrganizationType)
