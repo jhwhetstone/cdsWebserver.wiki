@@ -5,7 +5,7 @@ The **AddressType** is a container class for address information. Specifically, 
 
 * AddressType
 
-  * `List<String> AddressLine (required, each array element: min=1, max=40)`
+  * `List<String> AddressLine (required, array limit=3, each array element: min=1, max=40)`
 
     Local delivery information such as street, building number, PO box, or apartment  portion of a postal address.
 ***
@@ -37,7 +37,7 @@ The **AddressType** is a container class for address information. Specifically, 
 
     The expiration date of the address
 ***
-  * `List<String> AttentionLine (each array element: min=1, max=45)`
+  * `String AttentionLine (min=1, max=45)`
 
     The individual or office name within the postal address where the delivery should be directed.
 ***
