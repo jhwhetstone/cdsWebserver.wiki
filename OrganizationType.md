@@ -80,7 +80,7 @@ The **OrganizationType** class is the parent class of an organization record in 
     See [LocalOrganizationIDType](LocalOrganizationIDType)
 
     ***   
-  * `List<String> OrganizationName (min=1, max=60)`
+  * `String OrganizationName (min=1, max=60)`
     
     Name of Non-person entity such as Organization, Institution, Agency or Business.
 
