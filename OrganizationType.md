@@ -32,7 +32,7 @@ The **OrganizationType** class is the parent class of an organization record in 
      The unique identifier assigned by American College Testing available at www.act.org
 
     ***
-  * `String CCD (min=12, max=12)
+  * `String CCD (min=12, max=12)`
   
      The unique identifier assigned by National Center for Education Statistics as the Common Core of Data for each data exchange partner.
 
