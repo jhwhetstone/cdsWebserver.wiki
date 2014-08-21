@@ -8,4 +8,6 @@ The **SourceDestinationType** is the list element type for the **org.pesc.edexch
   * `OrganizationType organization`
 
     A [OrganizationType](OrganizationType) object
+
+    ***
   * `List<String> noteMessage`
