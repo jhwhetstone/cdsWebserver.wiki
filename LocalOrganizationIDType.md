@@ -9,6 +9,7 @@ The LocalOrganizationIDType class
 
     The unique identifier assigned at a local level, typically for use within a single state or province.
 
+    ***
   * `LocalOrganizationIDCodeQualifierType LocalOrganizationIDQualifier (required Enum.<state code>)`
 
     Code for US states, etc., and Canadian provinces
