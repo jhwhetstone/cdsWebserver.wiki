@@ -140,29 +140,24 @@ VALUES ('AD', 'Andorra'),('AE', 'United Arab Emirates'),('AF', 'Afghanistan'),('
 ('ZA', 'South Africa'),('ZM', 'Zambia'),('ZW', 'Zimbabwe');
 
 CREATE TABLE `addresses` (
-  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT COMMENT 'Main identifier primary key for the addresses table.',
-  `addressLine` VARCHAR(120) NOT NULL COMMENT 'Local delivery information such as street, building number, PO box, or apartment portion of a postal address.',
-  `city` VARCHAR(30) NOT NULL COMMENT 'The city portion of the Address.',
-  `postalCode` VARCHAR(17) NOT NULL COMMENT 'The postal code portion of the Address.',
-  `stateProvinceCode` INT UNSIGNED NOT NULL COMMENT 'Code for US states, etc., and Canadian provinces',
-  `stateProvince` VARCHAR(30) NULL COMMENT 'The literal name of the state, province or terriotory of a postal address. Use for addresses outside US or Canada.',
-  `countryCode` INT UNSIGNED NOT NULL COMMENT 'Code indicaticating Country. Use ISO 3166-1 alpha-2 standard. The codes are available at http://www.iso.org',
-  `effectiveDate` TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP COMMENT 'The effective date of the Address',
-  `expirationDate` TIMESTAMP NULL COMMENT 'The expiration date of the address',
-  `attentionLine` VARCHAR(45) NULL COMMENT 'The individual or office name within the postal address where the delivery should be directed.',
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT COMMENT 'Main identifier primary key for the addresses table.',
+  `addressLine` varchar(120) NOT NULL COMMENT 'Local delivery information such as street, building number, PO box, or apartment portion of a postal address.',
+  `city` varchar(30) NOT NULL COMMENT 'The city portion of the Address.',
+  `postalCode` varchar(17) NOT NULL COMMENT 'The postal code portion of the Address.',
+  `stateProvinceCode` int(10) unsigned NOT NULL COMMENT 'Code for US states, etc., and Canadian provinces',
+  `stateProvince` varchar(30) DEFAULT NULL COMMENT 'The literal name of the state, province or terriotory of a postal address. Use for addresses outside US or Canada.',
+  `countryCode` int(10) unsigned NOT NULL COMMENT 'Code indicaticating Country. Use ISO 3166-1 alpha-2 standard. The codes are available at http://www.iso.org',
+  `effectiveDate` timestamp NULL DEFAULT CURRENT_TIMESTAMP COMMENT 'The effective date of the Address',
+  `expirationDate` timestamp NULL DEFAULT NULL COMMENT 'The expiration date of the address',
+  `attentionLine` varchar(45) DEFAULT NULL COMMENT 'The individual or office name within the postal address where the delivery should be directed.',
+  `contact` int(10) unsigned DEFAULT NULL,
   PRIMARY KEY (`id`),
-  INDEX `addresses_stateprovincecodes_id_idx` (`stateProvinceCode` ASC),
-  INDEX `addresses_countrycodees_id_idx` (`countryCode` ASC),
-  CONSTRAINT `addresses_stateprovincecodes_id`
-    FOREIGN KEY (`stateProvinceCode`)
-    REFERENCES `cdsdirectory`.`stateprovincecodes` (`id`)
-    ON DELETE RESTRICT
-    ON UPDATE NO ACTION,
-  CONSTRAINT `addresses_countrycodees_id`
-    FOREIGN KEY (`countryCode`)
-    REFERENCES `cdsdirectory`.`countrycodes` (`id`)
-    ON DELETE RESTRICT
-    ON UPDATE NO ACTION)
-COMMENT = 'This table was derived from the AddressType complexType in the CoreMain_v1.12.0.xsd schema file.';
+  KEY `addresses_stateprovincecodes_id_idx` (`stateProvinceCode`),
+  KEY `addresses_countrycodees_id_idx` (`countryCode`),
+  KEY `addresses_contacts_id_idx` (`contact`),
+  CONSTRAINT `addresses_contacts_id` FOREIGN KEY (`contact`) REFERENCES `contacts` (`id`) ON DELETE SET NULL ON UPDATE NO ACTION,
+  CONSTRAINT `addresses_countrycodees_id` FOREIGN KEY (`countryCode`) REFERENCES `countrycodes` (`id`) ON UPDATE NO ACTION,
+  CONSTRAINT `addresses_stateprovincecodes_id` FOREIGN KEY (`stateProvinceCode`) REFERENCES `stateprovincecodes` (`id`) ON UPDATE NO ACTION
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='This table was derived from the AddressType complexType in the CoreMain_v1.12.0.xsd schema file.';
 
 ```
