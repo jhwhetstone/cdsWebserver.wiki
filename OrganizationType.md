@@ -4,7 +4,7 @@
 The **OrganizationType** class is the parent class of an organization record in the directory server.
 
 * `OrganizationType`
-  * `String OPEID`
+  * `String OPEID (min=3, max=8)`
   
     The unique identifier assigned by the Office of Postsecondary Education for each data exchange partner.
 
