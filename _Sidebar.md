@@ -4,4 +4,5 @@
     * [ContactsType](ContactsType)
       * [AddressType](AddressType)
       * [EmailType](EmailType)
+      * [PhoneType](PhoneType)
     * AccreditationType
