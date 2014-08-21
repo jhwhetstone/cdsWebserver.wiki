@@ -3,32 +3,33 @@
 
 The ContactsType class houses information such as address, email, and phone number. 
 
-* `List<AddressType> Address`
-  
-  An array of [AddressType](AddressType) elements
- 
-* `List<EmailType> Email`
+* `ContactsType`
+  * `List<AddressType> Address`
 
-  An array of [EmailType](EmailType) elements
+    An array of [AddressType](AddressType) elements
+***
+  * `List<EmailType> Email`
 
-* `List<PhoneType> Phone`
+    An array of [EmailType](EmailType) elements
+***
+  * `List<PhoneType> Phone`
 
-  An array of [PhoneType](PhoneType) elements
+    An array of [PhoneType](PhoneType) elements
+***
+  * `List<URLType> URL`
 
-* `List<URLType> URL`
+    An array of [URLType](URLType) elements
+***
+  * `String ContactName (max=60)`
 
-  An array of [URLType](URLType) elements
+    A person that may be reached at communication sources provided by the source person
+***
+  * `String ContactTitle (max=60)`
 
-* `String ContactName (max=60)`
+    The position held by a person that may be reached at communication sources provided by the source person
+***
+  * `OkToContactType OkToContact (Enum.NO = 'No', Enum.YES = 'Yes')`
 
-  A person that may be reached at communication sources provided by the source person
-
-* `String ContactTitle (max=60)`
-
-  The position held by a person that may be reached at communication sources provided by the source person
-
-* `OkToContactType OkToContact (Enum.NO = 'No', Enum.YES = 'Yes')`
-
-  Indicates whether or not a specified person will allow others to communicate with him or her about the source person
-
-* `List<String> NoteMessage`
+    Indicates whether or not a specified person will allow others to communicate with him or her about the source person
+***
+  * `List<String> NoteMessage`
