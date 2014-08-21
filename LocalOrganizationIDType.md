@@ -3,10 +3,12 @@
 
 The LocalOrganizationIDType class
 
-* `String LocalOrganizationIDCode (min=1, max=35)`
+* `LocalOrganizationIDType`
 
-  The unique identifier assigned at a local level, typically for use within a single state or province.
+  * `String LocalOrganizationIDCode (min=1, max=35)`
 
-* `LocalOrganizationIDCodeQualifierType LocalOrganizationIDQualifier (Enum)`
+    The unique identifier assigned at a local level, typically for use within a single state or province.
 
-  Code for US states, etc., and Canadian provinces
+  * `LocalOrganizationIDCodeQualifierType LocalOrganizationIDQualifier (Enum)`
+
+    Code for US states, etc., and Canadian provinces
