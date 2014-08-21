@@ -61,14 +61,6 @@ The **OrganizationType** class is the parent class of an organization record in 
   * `LocalOrganizationIDType LocalOrganizationID `
     
     See [LocalOrganizationIDType](LocalOrganizationIDType)
-    
-    * `String LocalOrganizationIDCode (min=1, max=35)`
-      
-      The unique identifier assigned at a local level, typically for use within a single state or province.
-      
-    * `LocalOrganizationIDCodeQualifierType LocalOrganizationIDQualifier (Enum)`
-      
-      Code for US states, etc., and Canadian provinces
       
   * `List<String> OrganizationName (min=1, max=60)`
     
