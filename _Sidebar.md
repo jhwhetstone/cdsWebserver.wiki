@@ -2,3 +2,4 @@
 * [OrganizationType](OrganizationType)
 * [LocalOrganizationIDType](LocalOrganizationIDType)
 * [ContactsType](ContactsType)
+* [AddressType](AddressType)
