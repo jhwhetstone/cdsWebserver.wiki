@@ -6,4 +6,4 @@
       * [EmailType](EmailType)
       * [PhoneType](PhoneType)
       * [URLType](URLType)
-    * AccreditationType
+    * [AccreditationType](AccreditationType)
