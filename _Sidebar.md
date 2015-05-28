@@ -1,10 +1,1 @@
-[Database](Database)
-* [SourceDestinationType](SourceDestinationType)
- * [OrganizationType](OrganizationType)
-   * [LocalOrganizationIDType](LocalOrganizationIDType)
-    * [ContactsType](ContactsType)
-      * [AddressType](AddressType)
-      * [EmailType](EmailType)
-      * [PhoneType](PhoneType)
-      * [URLType](URLType)
-    * [AccreditationType](AccreditationType)
+
