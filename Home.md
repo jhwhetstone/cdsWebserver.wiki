@@ -4,6 +4,5 @@
 * [Git/GitHub](Developer Documentation (Git GitHub))
 * [Maven](Developer Documentation (Maven))
 * [Tomcat](Developer Documentation (Tomcat))
-* WSDL/Web Service
-* [Database](Database)
+* [Design Overview](Project Components)
 
